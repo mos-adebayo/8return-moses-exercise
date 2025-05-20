@@ -1,7 +1,5 @@
+import { Typography } from "@mui/material";
+
 export const PublicHomepage = () => {
-  return (
-    <div>
-      Home
-    </div>
-  );
+  return <Typography>Home page</Typography>;
 };

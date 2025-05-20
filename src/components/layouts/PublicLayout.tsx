@@ -1,11 +1,12 @@
 import { Outlet } from "react-router-dom";
+import { Box, Typography } from "@mui/material";
 
 const PublicLayout = () => {
   return (
-    <div>
-      Public Layout
+    <Box>
+      <Typography>PublicLayout</Typography>
       <Outlet />
-    </div>
+    </Box>
   );
 };
 

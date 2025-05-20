@@ -1,9 +1,7 @@
+import { Typography } from "@mui/material";
+
 const Login = () => {
-  return (
-    <div>
-      Login
-    </div>
-  );
+  return <Typography>Login</Typography>;
 };
 
 export default Login;

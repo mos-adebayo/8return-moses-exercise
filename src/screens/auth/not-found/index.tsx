@@ -1,9 +1,7 @@
+import { Typography } from "@mui/material";
+
 const NotFoundScreen = () => {
-  return (
-    <div>
-      Not Found
-    </div>
-  );
+  return <Typography>Not found</Typography>;
 };
 
 export default NotFoundScreen;

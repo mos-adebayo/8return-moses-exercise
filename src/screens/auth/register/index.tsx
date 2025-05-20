@@ -1,9 +1,7 @@
+import { Typography } from "@mui/material";
+
 const Register = () => {
-  return (
-    <div>
-      Registration
-    </div>
-  );
+  return <Typography>Register</Typography>;
 };
 
 export default Register;
