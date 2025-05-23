@@ -27,8 +27,7 @@ export const Router = () => {
           element={<PublicLayout />}
           errorElement={<InternalError />}
         >
-          <Route index element={<Navigate to={ROUTES.PUBLIC_HOME_ROUTE} />} />
-          <Route path={ROUTES.PUBLIC_HOME_ROUTE} element={<PublicHomepage />} />
+          <Route index element={<PublicHomepage />} />
         </Route>
         <Route path="*" element={<NotFoundScreen />} />
       </Routes>

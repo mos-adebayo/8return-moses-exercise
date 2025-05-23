@@ -1,6 +1,6 @@
-# React + Typescript Frontend
+# # React + Typescript + Vite + Material-UI Frontend
 
-# Available Scripts
+## Available Scripts 
 
 ### Start Dev
 ``
@@ -13,7 +13,13 @@ npm run test
 ``
 
 
-### Linting
+### Test Coverage
+``
+npm run test:coverage
+``
+
+
+### Linting 
 ``
 npm run lint:check
 ``
