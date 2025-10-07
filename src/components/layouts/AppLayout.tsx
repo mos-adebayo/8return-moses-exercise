@@ -3,7 +3,7 @@ import { Box } from "@mui/material";
 
 const AppLayout = () => {
   return (
-    <Box>
+    <Box py={4}>
       <Outlet />
     </Box>
   );
