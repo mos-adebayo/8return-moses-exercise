@@ -1,4 +1,4 @@
-# # React + Typescript + Vite + Material-UI Frontend
+# # Moses 8returns Exercise
 
 ## Available Scripts 
 
